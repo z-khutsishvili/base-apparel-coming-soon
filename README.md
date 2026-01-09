@@ -4,8 +4,8 @@ This is a solution to the [Base Apparel coming soon page challenge on Frontend M
 
 ### Links
 
-- Solution URL: [https://www.frontendmentor.io/solutions/base-apparel-coming-soon-page-H8kfOeK5Ah](https://www.frontendmentor.io/solutions/base-apparel-coming-soon-page-H8kfOeK5Ah)
-- Live Site URL: [https://zauri-khutsishvili.github.io/base-apparel-coming-soon/](https://zauri-khutsishvili.github.io/base-apparel-coming-soon/)
+- Solution URL: [https://www.frontendmentor.io/solutions/base-apparel-coming-soon-page-DnsivK1tGG](https://www.frontendmentor.io/solutions/base-apparel-coming-soon-page-DnsivK1tGG)
+- Live Site URL: [https://z-khutsishvili.github.io/base-apparel-coming-soon/](https://z-khutsishvili.github.io/base-apparel-coming-soon/)
 
 ## Built with
 
@@ -18,4 +18,4 @@ This is a solution to the [Base Apparel coming soon page challenge on Frontend M
 
 ## Author
 
-- Frontend Mentor - [@zauri-khutsishvili](https://www.frontendmentor.io/profile/zauri-khutsishvili)
+- Frontend Mentor - [@z-khutsishvili](https://www.frontendmentor.io/profile/z-khutsishvili)
